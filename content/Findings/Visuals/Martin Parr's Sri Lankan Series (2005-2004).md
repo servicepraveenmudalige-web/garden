@@ -1,3 +1,9 @@
+---
+tags:
+  - sri-lanka
+  - street
+  - photography
+---
 Link: https://martinparr.com/2005/the-season-in-little-england/
 
 Tags: [[Sri Lanka]] [[Street]] [[Photography]]
