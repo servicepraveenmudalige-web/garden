@@ -1,0 +1,12 @@
+extends: default
+configuration:
+  pageTitle: Prathi
+  baseUrl: servicepraveenmudalige-web.github.io/garden
+  ignorePatterns:
+    - .obsidian
+    - private
+    - Templates
+    - Notetaker
+plugins:
+  - source: "@quartz-community/explicit-publish"
+    enabled: true
